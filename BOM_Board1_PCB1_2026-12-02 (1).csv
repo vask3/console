@@ -2,5 +2,8 @@ No.	Quantity	Comment	Designator	Footprint	Value	Manufacturer Part	Manufacturer	S
 1	1	1.8inch LCD Module	LCD1	LCD-TH_L56.5-W34.0_1-8INCH-LCD-MODULE		1.8inch LCD Module	Waveshare	C359940	LCSC	Displays:LCD Screen	7.2107	7.2124	0	0	7.21	yes	1.8inch LCD Module	https://www.lcsc.com/product-detail/C359940.html
 2	10	TS-1109S-B-L	SW1,SW2,SW3,SW4,SW5,SW6	SW-SMD_4P-L4.5-W4.5-P3.00-LS6.8		TS-1109S-B-L	XKB Connection	C480325	LCSC	Switches:Tactile Switches	0.0423	0.0419	773		0.42	yes	TS-1109S-B-L	https://www.lcsc.com/product-detail/C480325.html
 3	1	Raspberry Pi Pico 2	U1	COMM-SMD_L51.0-W21.0-P2.54_SC0916		Raspberry Pi Pico 2	Raspberry Pi	C41407547	LCSC			9.3939		672	9.39	yes	Raspberry Pi Pico 2	https://www.lcsc.com/product-detail/C41407547.html
-Shipping	1	Global Direct Standard Line (Bulgaria)									11.51			11.51	no		
-Total	12	Full Cost (Including Shipping)													28.53	no		
+4	1	LCSC Shipping (Global Direct Standard Line)								LCSC				11.51	no		
+5	1	PCB Fabrication (1 item)	PCB1			Custom PCB	JLCPCB		JLCPCB	PCB	8.10				8.10	yes	Custom PCB	https://jlcpcb.com/
+6	1	JLCPCB Shipping (Global Standard Direct Line)								JLCPCB				1.50	no		
+7	1	JLCPCB Customs duties & taxes (IOSS/VAT)								JLCPCB				7.34	no		
+Total		Full Cost (LCSC + JLCPCB + Shipping & Taxes)													45.47	no		
