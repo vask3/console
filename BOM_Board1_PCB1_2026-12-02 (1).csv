@@ -2,9 +2,7 @@ No.	Quantity	Comment	Designator	Footprint	Value	Manufacturer Part	Manufacturer	S
 1	1	1.8inch LCD Module	LCD1	LCD-TH_L56.5-W34.0_1-8INCH-LCD-MODULE		1.8inch LCD Module	Waveshare	C359940	LCSC	Displays:LCD Screen	7.2107	7.2124	0	0	7.21	yes	1.8inch LCD Module	https://www.lcsc.com/product-detail/C359940.html
 2	10	TS-1109S-B-L	SW1,SW2,SW3,SW4,SW5,SW6	SW-SMD_4P-L4.5-W4.5-P3.00-LS6.8		TS-1109S-B-L	XKB Connection	C480325	LCSC	Switches:Tactile Switches	0.0423	0.0419	773		0.42	yes	TS-1109S-B-L	https://www.lcsc.com/product-detail/C480325.html
 3	1	Raspberry Pi Pico 2 with Headers (8.00 EUR excl. VAT)	U1	COMM-TH_L51.0-W21.0-P2.54_RP2350-PICO2-HDR		RP2350-PICO2-HDR	Raspberry Pi / Olimex	RP2350-PICO2-HDR	Olimex	Microcontrollers				In Stock	8.66	yes	RP2350-PICO2-HDR	https://www.olimex.com/Products/RaspberryPi/PICO/RP2350-PICO2/
-4	1	Olimex VAT 20% (1.60 EUR on 8.00 EUR)			Olimex VAT (20%)	Olimex		Olimex	Taxes & Duties					1.73	no	Olimex VAT 20%	https://www.olimex.com/Products/RaspberryPi/PICO/RP2350-PICO2/
-5	1	LCSC Shipping (Global Direct Standard Line)			LCSC Shipping	LCSC		LCSC	Shipping		11.51			11.51	no	LCSC Shipping	https://www.lcsc.com/
-6	1	PCB Fabrication (1 item)	PCB1		Custom PCB	JLCPCB		JLCPCB	PCB	8.10					8.10	yes	Custom PCB	https://jlcpcb.com/
-7	1	JLCPCB Shipping (Global Standard Direct Line)			JLCPCB Shipping	JLCPCB		JLCPCB	Shipping	1.50					1.50	no	JLCPCB Shipping	https://jlcpcb.com/
-8	1	JLCPCB Customs duties & taxes (IOSS/VAT)			JLCPCB Customs & Taxes	JLCPCB		JLCPCB	Taxes & Duties	7.34					7.34	no	JLCPCB Customs & Taxes	https://jlcpcb.com/
-Total		Full Cost (LCSC + Olimex + VAT + JLCPCB + Shipping & Taxes)													46.47	no		
+4	1	LCSC Shipping (Global Direct Standard Line)			LCSC Shipping	LCSC		LCSC	Shipping		11.51			11.51	no	LCSC Shipping	https://www.lcsc.com/
+5	1	PCB Fabrication (1 item)	PCB1		Custom PCB	JLCPCB		JLCPCB	PCB	8.10					8.10	yes	Custom PCB	https://jlcpcb.com/
+6	1	JLCPCB Shipping (Global Standard Direct Line)			JLCPCB Shipping	JLCPCB		JLCPCB	Shipping	1.50					1.50	no	JLCPCB Shipping	https://jlcpcb.com/
+Total		Full Cost (LCSC + Olimex + JLCPCB + Shipping)													37.40	no
